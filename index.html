@@ -40,7 +40,21 @@ footer{text-align:center;color:#777582;font-size:10px;padding:30px 0 8px;letter-
 @media(max-width:760px){.hero{padding:26px 22px;min-height:270px}.layout{grid-template-columns:1fr}.marketgrid{grid-template-columns:repeat(2,1fr)}.admincols{grid-template-columns:1fr}.adminmenu{display:flex;overflow:auto;gap:6px}.adminmenu button{white-space:nowrap;width:auto}.top{height:66px}.status{display:none}.bottom{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom));background:rgba(8,9,13,.82);backdrop-filter:blur(24px);border-top:1px solid var(--line)}.bottom button{background:none;border:0;color:#b9b5be;font-size:10px;padding:6px}.bottom button.active{color:var(--gold)}.wrap{padding-bottom:100px}}
 @media(max-width:390px){.marketgrid{grid-template-columns:1fr}.hero h1{font-size:33px}}
 </style></head>
-<body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://vuxsvyevnjaudvnizmac.supabase.co";
+
+const SUPABASE_KEY = "sb_publishable_jVuSDLIoAtN3_JSgK1lWLA_yHxCpKqb";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+console.log("NEXUS connected to Supabase");
+</script>
+  <body>
 <div class="wrap">
 <header class="top"><div class="brand"><div class="brandmark">✦</div><div><div class="brandname" id="brandName">NEXUS</div><div class="tagline">PRIVATE SOCIAL CLUB</div></div></div><div class="topright"><span class="status">✧ MEMBERS EXPERIENCE</span><button class="btn small" onclick="showPage('admin')">پنل مدیریت</button></div></header>
 <section class="hero glass"><div><div class="eyebrow" id="heroEyebrow">A NEW DIGITAL EXPERIENCE</div><h1 id="heroTitle">فراتر از یک شبکه؛<br><span class="gold">دنیای اختصاصی تو.</span></h1><p id="heroDesc">در NEXUS ارتباطات، محتوای خاص و بازار خدمات تلگرام در یک تجربه لوکس و یکپارچه کنار هم قرار می‌گیرند.</p><div class="actions"><button class="btn primary" onclick="showPage('feed')">ورود به فید <span>↗</span></button><button class="btn" onclick="showPage('market')">مشاهده بازار</button></div></div></section>
